@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Data, features, checkpoints and run outputs never go in the repo.
+data/
+features/
+checkpoints/
+runs/
+outputs/
+*.wav
+*.flac
+*.npy
+*.npz
+*.h5
+*.safetensors
+*.pt
+*.ckpt
+
+# Machine-local configuration.
+.env
+configs/paths.local.*
